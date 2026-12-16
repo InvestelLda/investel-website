@@ -168,7 +168,7 @@ export const legal: Record<'pt' | 'en', Record<LegalDoc, LegalText>> = {
         {
           h: 'Registos turísticos',
           p: [
-            'Os empreendimentos turísticos apresentados estão inscritos no Registo Nacional dos Empreendimentos Turísticos (RNET), gerido pelo Turismo de Portugal, I.P.: Hotel Rainha D. Amélia — Hotel de 4 estrelas, RNET n.º 18; Casas do Regato — Turismo no Espaço Rural, Casa de Campo, RNET n.º 3692.',
+            'Os empreendimentos turísticos apresentados estão inscritos no Registo Nacional dos Empreendimentos Turísticos (RNET), gerido pelo Turismo de Portugal, I.P.: Hotel Rainha D. Amélia, Arts & Leisure — Hotel de 4 estrelas, RNET n.º 18; Casas do Regato — Turismo no Espaço Rural, Casa de Campo, RNET n.º 3692.',
           ],
         },
         {
@@ -349,7 +349,7 @@ export const legal: Record<'pt' | 'en', Record<LegalDoc, LegalText>> = {
         {
           h: 'Tourism registrations',
           p: [
-            'The tourist establishments presented are listed in the National Register of Tourist Establishments (RNET), managed by Turismo de Portugal, I.P.: Hotel Rainha D. Amélia — 4-star hotel, RNET no. 18; Casas do Regato — rural tourism country house, RNET no. 3692.',
+            'The tourist establishments presented are listed in the National Register of Tourist Establishments (RNET), managed by Turismo de Portugal, I.P.: Hotel Rainha D. Amélia, Arts & Leisure — 4-star hotel, RNET no. 18; Casas do Regato — rural tourism country house, RNET no. 3692.',
           ],
         },
         {
