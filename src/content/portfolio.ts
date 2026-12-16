@@ -42,8 +42,8 @@ export const portfolio: PortfolioItem[] = [
     registration: { pt: 'Hotel ★★★★ · RNET n.º 18', en: '4-star hotel · RNET no. 18' },
     image: 'hotel',
     imageAlt: {
-      pt: 'Suite Cargaleiro do Hotel Rainha D. Amélia, com painel do artista sobre a cabeceira',
-      en: 'The Cargaleiro Suite at Hotel Rainha D. Amélia, with the artist’s panel above the bed',
+      pt: 'Suite Cargaleiro do Hotel Rainha D. Amélia, Arts & Leisure, com painel do artista sobre a cabeceira',
+      en: 'The Cargaleiro Suite at Hotel Rainha D. Amélia, Arts & Leisure, with the artist’s panel above the bed',
     },
     url: 'https://www.hotelrainhadamelia.pt',
   },
