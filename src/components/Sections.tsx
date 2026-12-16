@@ -220,7 +220,7 @@ export function Vision() {
       </div>
       <div className="vision__shade" aria-hidden="true" />
       <div className="vision__content container">
-        <Eyebrow n="04">{t.vision.eyebrow}</Eyebrow>
+        <Eyebrow n="05">{t.vision.eyebrow}</Eyebrow>
         <h2 id="visao-title" className="display display--xxl" data-reveal>
           {t.vision.title}
         </h2>

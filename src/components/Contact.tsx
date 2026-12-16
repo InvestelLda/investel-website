@@ -101,7 +101,7 @@ export function Contact() {
     <section className="section contact" id="contactos" aria-labelledby="contactos-title">
       <div className="container contact__grid">
         <div className="contact__intro">
-          <Eyebrow n="05">{t.contact.eyebrow}</Eyebrow>
+          <Eyebrow n="06">{t.contact.eyebrow}</Eyebrow>
           <h2 id="contactos-title" className="display display--xl" data-reveal>
             {t.contact.title}
           </h2>
