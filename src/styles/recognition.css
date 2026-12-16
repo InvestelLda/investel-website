@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Reconhecimento e Distinções — estilos da secção (src/components/Recognition.tsx)
+   Usa os tokens de global.css. Importado pelo próprio componente, entra no
+   mesmo ficheiro CSS do build.
+   ========================================================================== */
+
+/* Com o 6.º item no menu, os rótulos não quebram linha a 1024 px. */
+.header__nav a {
+  white-space: nowrap;
+}
+
+.recognition {
+  background: var(--ivory-soft);
+}
+.recognition__head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(1rem, 2vw, 2rem);
+  align-items: end;
+}
+.recognition__head .eyebrow {
+  grid-column: 1 / -1;
+}
+.recognition__head .display {
+  grid-column: 1 / span 7;
+}
+.recognition__intro {
+  grid-column: 8 / span 5;
+  color: var(--muted);
+  padding-bottom: 0.6rem;
+}
+.recognition__group {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(1rem, 2vw, 2rem);
+  row-gap: 1.5rem;
+  padding-block: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--line);
+}
+.recognition__head + .recognition__group {
+  margin-top: clamp(3.5rem, 7vw, 5.5rem);
+}
+.recognition__group:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.recognition__group-head {
+  grid-column: 1 / span 4;
+}
+.recognition__group-title {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--green);
+}
+.recognition__group-text {
+  margin-top: 0.6rem;
+  max-width: 20rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.badges {
+  grid-column: 5 / span 8;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem clamp(1.5rem, 3vw, 3rem);
+}
+.badge-card {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.badge-card__seal {
+  width: 120px;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.badge-card__seal img {
+  width: auto;
+  height: auto;
+  max-width: 120px;
+  max-height: 88px;
+}
+.badge-card__holder {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.badge-card__name {
+  margin: 0.3rem 0 0;
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--green);
+}
+.badge-card__detail {
+  margin-top: 0.35rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.badge-card__years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.9rem;
+}
+.badge-card__valid {
+  display: inline-block;
+  margin-top: 0.9rem;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--line);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  color: var(--green);
+  font-variant-numeric: tabular-nums;
+}
+.badge-card__years li {
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--line);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  color: var(--green);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1100px) {
+  .recognition__group-head,
+  .badges {
+    grid-column: 1 / -1;
+  }
+  .recognition__group-text {
+    max-width: 36rem;
+  }
+}
+@media (max-width: 860px) {
+  .recognition__head .display,
+  .recognition__intro {
+    grid-column: 1 / -1;
+  }
+  .recognition__intro {
+    margin-top: 1.25rem;
+  }
+}
+@media (max-width: 680px) {
+  .badges {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 420px) {
+  .badge-card {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 1.1rem;
+  }
+  .badge-card__seal {
+    width: 88px;
+    height: 72px;
+  }
+  .badge-card__seal img {
+    max-width: 88px;
+    max-height: 72px;
+  }
+}
