@@ -52,7 +52,7 @@ export const portfolio: PortfolioItem[] = [
     en: 'The Cargaleiro Suite at Hotel Rainha D. Amélia',
   },
   url: 'https://www.hotelrainhadamelia.pt',
-},
+  },
   {
     id: 'herdade-do-regato',
     logo: { file: 'herdade-do-regato', width: 1132, height: 1186, svg: true },
