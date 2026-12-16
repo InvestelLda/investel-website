@@ -32,7 +32,7 @@ export const portfolio: PortfolioItem[] = [
 {
   id: 'hotel-rainha-d-amelia',
   logo: { file: 'hotel-rainha-d-amelia', width: 1059, height: 270 },
-  name: 'Hotel Rainha D. Amélia Arts & Leisure',
+  name: 'Hotel Rainha D. Amélia, Arts & Leisure',
   sector: {
     pt: 'Hotelaria · Arts & Leisure',
     en: 'Hospitality · Arts & Leisure'
