@@ -29,24 +29,30 @@ export interface PortfolioItem {
 }
 
 export const portfolio: PortfolioItem[] = [
-  {
-    id: 'hotel-rainha-d-amelia',
-    logo: { file: 'hotel-rainha-d-amelia', width: 1059, height: 270 },
-    name: 'Hotel Rainha D. Amélia',
-    sector: { pt: 'Hotelaria', en: 'Hospitality' },
-    location: 'Castelo Branco',
-    description: {
-      pt: 'Hotel de quatro estrelas no centro de Castelo Branco, com 64 quartos — entre eles a Suite Cargaleiro —, restaurante e salas para reuniões e eventos. Em funcionamento desde 1992.',
-      en: 'A four-star hotel in the centre of Castelo Branco, with 64 rooms — including the Cargaleiro Suite — a restaurant and meeting and event facilities. Open since 1992.',
-    },
-    registration: { pt: 'Hotel ★★★★ · RNET n.º 18', en: '4-star hotel · RNET no. 18' },
-    image: 'hotel',
-    imageAlt: {
-      pt: 'Suite Cargaleiro do Hotel Rainha D. Amélia, Arts & Leisure, com painel do artista sobre a cabeceira',
-      en: 'The Cargaleiro Suite at Hotel Rainha D. Amélia, Arts & Leisure, with the artist’s panel above the bed',
-    },
-    url: 'https://www.hotelrainhadamelia.pt',
+{
+  id: 'hotel-rainha-d-amelia',
+  logo: { file: 'hotel-rainha-d-amelia', width: 1059, height: 270 },
+  name: 'Hotel Rainha D. Amélia Arts & Leisure',
+  sector: {
+    pt: 'Hotelaria · Arts & Leisure',
+    en: 'Hospitality · Arts & Leisure'
   },
+  location: 'Castelo Branco',
+  description: {
+    pt: 'Hotel de quatro estrelas no centro de Castelo Branco, com 64 quartos — entre eles a Suite Cargaleiro —, restaurante e salas para reuniões e eventos. Uma experiência de hotelaria, arte e lazer desde 1992.',
+    en: 'A four-star hotel in the centre of Castelo Branco, with 64 rooms — including the Cargaleiro Suite —, a restaurant and meeting and event facilities. An experience combining hospitality, art and leisure since 1992.',
+  },
+  registration: {
+    pt: 'Hotel ★★★★ · RNET n.º 18',
+    en: '4-star hotel · RNET no. 18'
+  },
+  image: 'hotel',
+  imageAlt: {
+    pt: 'Suite Cargaleiro do Hotel Rainha D. Amélia',
+    en: 'The Cargaleiro Suite at Hotel Rainha D. Amélia',
+  },
+  url: 'https://www.hotelrainhadamelia.pt',
+},
   {
     id: 'herdade-do-regato',
     logo: { file: 'herdade-do-regato', width: 1132, height: 1186, svg: true },
