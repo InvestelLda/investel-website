@@ -81,7 +81,7 @@ export const site = {
     },
     {
       id: 'hotel',
-      name: 'Hotel Rainha D. Amélia',
+      name: 'Hotel Rainha D. Amélia, Arts & Leisure',
       logo: { file: 'hotel-rainha-d-amelia', width: 1059, height: 270 } as { file: string; width: number; height: number; svg?: boolean } | null,
       role: { pt: 'Reservas · Reuniões e eventos', en: 'Bookings · Meetings and events' },
       address: ['Rua de Santiago, 15', '6000-179 Castelo Branco'],
