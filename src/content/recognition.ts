@@ -112,15 +112,6 @@ export const distinctions: Distinction[] = [
     years: [2024],
     logo: { file: 'igualdade-salarial', width: 350, height: 176 },
   },
-  {
-    id: 'eficiencia-energetica',
-    group: 'sustainability',
-    name: { pt: 'Eficiência Energética', en: 'Energy Efficiency seal' },
-    detail: { pt: 'AHRESP · ERSE', en: 'AHRESP · ERSE' },
-    years: [],
-    validUntil: '2027-01-20',
-    logo: { file: 'eficiencia-energetica', width: 176, height: 176 },
-  },
 
   // ── Turismo
   {
